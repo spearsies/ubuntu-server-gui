@@ -23,7 +23,7 @@
     "dependencies": {
         "ssh2": "0.3.4",
         "node-webkit-updater": "rawberg/node-webkit-updater",
-        "rollbar": "0.3.10",
+        "rollbar": "2.26.5",
         "mixpanel": "0.0.20"
     },
 
